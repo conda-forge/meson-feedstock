@@ -1,5 +1,5 @@
 context:
-  version: "1.13.0"
+  version: "1.13.1"
 
 package:
   name: meson
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/mesonbuild/meson/releases/download/${{ version }}/meson-${{ version }}.tar.gz
-  sha256: 9c689a80a73bd51d98868f463f3554a64e4def838a609c2bfd223f048b0c2d02
+  sha256: 5d9174368bcbd90902a8283311ac28f8d8a4aca7e0a01a8da4d547917add3cf2
   patches:
     # See conda-forge/glib-feedstock#40 for documentation regarding the RPATH patch
     - patches/0001-Only-fix-RPATH-if-install_rpath-is-not-empty.patch
